@@ -21,7 +21,7 @@ a{color:var(--acc)}
 <nav><a href="#aydinlatma">KVKK aydınlatma metni</a><a href="#riza">Zevk profili açık rıza metni</a><a href="#hesap-silme">Hesap silme</a></nav>
 <section id="aydinlatma"><h2>RAF KARNESİ</h2>
 <h2>KİŞİSEL VERİLERİN İŞLENMESİ HAKKINDA AYDINLATMA METNİ</h2>
-<p><strong>Son güncelleme: 16 Aralık 2026</strong></p>
+<p><strong>Son güncelleme: 17 Aralık 2026</strong></p>
 <h3>1. Veri sorumlusu</h3>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu:</p>
 <ul>
@@ -75,6 +75,7 @@ a{color:var(--acc)}
 <h4>E. Teknik ve güvenlik bilgileri</h4>
 <p>Uygulama reklam kimliği veya rehber bilgisi toplamaz.</p>
 <p><strong>Çökme raporları (Firebase Crashlytics):</strong> Uygulama beklenmedik şekilde kapanır ya da bir hata oluşursa, hatayı bulup düzeltebilmek için Google'ın Firebase Crashlytics hizmetine otomatik bir çökme raporu gönderilir. Bu raporda cihaz modeli, işletim sistemi sürümü, uygulama sürümü, hatanın oluştuğu andaki teknik hata kaydı, raporun oluştuğu zaman ve bu kurulum için rastgele oluşturulan bir kimlik bulunur. Rapora kullanıcı adı, e-posta adresi, telefon numarası, yorum ya da fotoğraf eklenmez. Çökme raporları yalnızca uygulamanın mağazadan indirilen sürümünde gönderilir, Google tarafından 90 gün saklanır ve yalnızca uygulama yöneticileri tarafından görüntülenebilir. Aynı hatanın kısa bir özeti (hata kaydı, hatanın uygulamadaki yeri, cihaz modeli, işletim sistemi sürümü, uygulama sürümü ve zaman) ayrıca uygulamanın Cloud Firestore veritabanına kaydedilir; bu özete de kullanıcı adı, e-posta, telefon numarası ya da kullanıcı kimliği eklenmez, yalnızca yöneticiler görebilir ve en geç 90 gün sonra silinir. Hukuki sebep: uygulamanın güvenli ve hatasız çalışmasını sağlamaya yönelik meşru menfaat (KVKK m. 5/2-f).</p>
+<p><strong>Duyuru bildirimleri (Firebase Cloud Messaging):</strong> Bildirimlere izin verirsen, sana duyuru gönderebilmek için telefonundaki uygulama kurulumuna özel rastgele bir bildirim kimliği (jeton) Google tarafından oluşturulur ve işlenir. Bu kimlik uygulamanın veritabanına kaydedilmez ve hesabınla eşleştirilmez. Duyuruları Ayarlar &gt; Duyuru bildirimleri bölümünden istediğin zaman kapatabilirsin; kapattığında kimlik silinir.</p>
 <p>Bununla birlikte Firebase ve Google hizmetleri; kimlik doğrulama, güvenlik ve kötüye kullanımın önlenmesi kapsamında IP adresi, kullanıcı aracısı (user-agent) ve teknik doğrulama bilgilerini işleyebilir.</p>
 <p>Telefonla kimlik doğrulama ve uygulama bütünlüğünün kontrolü sırasında ilgili Google doğrulama hizmetleri kullanılabilir.</p>
 <h4>F. Yaş sınırı</h4>
@@ -131,6 +132,8 @@ a{color:var(--acc)}
 </ul>
 <p><strong>Firebase Crashlytics (çökme raporları):</strong></p>
 <ul><li>Amerika Birleşik Devletleri: Çökme raporları Google'ın ABD'deki sunucularında işlenir ve saklanır.</li></ul>
+<p><strong>Firebase Cloud Messaging (duyuru bildirimleri):</strong></p>
+<ul><li>Bildirim kimliği, Google'ın global altyapısında (Amerika Birleşik Devletleri dahil) yurt dışındaki sunucularda işlenebilir.</li></ul>
 <p><strong>Open Food Facts (barkod ile ürün arama):</strong></p>
 <p>Ürün eklerken barkod okutulduğunda veya barkod numarası yazıldığında, ürün adı ve markasının otomatik getirilebilmesi için okutulan barkod numarası, herkese açık bir ürün veri tabanı olan Open Food Facts'in sunucularına (world.openfoodfacts.org) gönderilir. İnternet bağlantısının doğası gereği bu istek sırasında cihazın IP adresi de söz konusu hizmet tarafından görülebilir. Kullanıcı adı, e-posta adresi, telefon numarası ve yorumlar gibi bilgiler bu hizmete gönderilmez. Barkodla arama özelliğini kullanmayan kullanıcılar için bu aktarım yapılmaz.</p>
 <p><strong>Yapay zekâ destekli şikâyet incelemesi (Anthropic):</strong></p>
